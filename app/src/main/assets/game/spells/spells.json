@@ -5,7 +5,7 @@
       "id": "line_drill",
       "name": "Line Drill",
       "school": "PHYSICAL",
-      "basePower": 40,
+      "basePower": 62,
       "description": "The basic rhythm of the line: case, scan, slot, move on. Free, tireless, always available.",
       "exampleChant": "line drill!",
       "aliases": [
@@ -97,7 +97,7 @@
       "id": "grind_out",
       "name": "Grind Out",
       "school": "PHYSICAL",
-      "basePower": 60,
+      "basePower": 70,
       "description": "The stubborn hour: no breaks, no conversation, just the grunt work until the pallet is gone.",
       "exampleChant": "grind out!",
       "aliases": [
@@ -439,7 +439,7 @@
       "id": "searing_shift",
       "name": "Searing Shift",
       "school": "PYROMANCY",
-      "basePower": 58,
+      "basePower": 70,
       "description": "The closing heat of a double shift \u2014 you're already burned, so you don't feel it anymore.",
       "exampleChant": "searing shift!",
       "aliases": [
@@ -572,7 +572,7 @@
       "id": "root_cause",
       "name": "Root Cause",
       "school": "NATURE",
-      "basePower": 52,
+      "basePower": 70,
       "description": "Stop patching the symptom; trace it back to the source and tear that out instead.",
       "exampleChant": "root cause!",
       "aliases": [
@@ -684,7 +684,7 @@
       "id": "backroom_whisper",
       "name": "Backroom Whisper",
       "school": "SHADOW",
-      "basePower": 50,
+      "basePower": 70,
       "description": "The conversation that happens at the baler, in the smoke break, just out of camera range.",
       "exampleChant": "backroom whisper!",
       "aliases": [
@@ -820,7 +820,7 @@
       "id": "volt_snap",
       "name": "Volt Snap",
       "school": "ELECTROMANCY",
-      "basePower": 58,
+      "basePower": 70,
       "description": "The impact gun's snap: four lugs off in a heartbeat and the stubborn part gives up first.",
       "exampleChant": "volt snap!",
       "aliases": [
@@ -843,7 +843,7 @@
       "id": "coolant_chill",
       "name": "Coolant Chill",
       "school": "CRYOMANCY",
-      "basePower": 50,
+      "basePower": 70,
       "description": "Drain the overheated radiator and watch the steam die \u2014 the engine cools to working temperature.",
       "exampleChant": "coolant chill!",
       "aliases": [
@@ -866,7 +866,7 @@
       "id": "bay_heat",
       "name": "Bay Heat",
       "school": "PYROMANCY",
-      "basePower": 52,
+      "basePower": 55,
       "hitsAll": true,
       "description": "The working heat of a shop at full tilt: every tech moving, every lift loaded, the whole building cooking.",
       "exampleChant": "bay heat!",
@@ -1201,7 +1201,7 @@
       "id": "frozen_out",
       "name": "Frozen Out",
       "school": "CRYOMANCY",
-      "basePower": 55,
+      "basePower": 65,
       "description": "She stops engaging: no argument, no reaction, nothing for the bluster to push against until it runs out of air.",
       "exampleChant": "frozen out!",
       "aliases": [

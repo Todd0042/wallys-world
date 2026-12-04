@@ -23,7 +23,7 @@
     "speed": 58,
     "defense": 6,
     "avatarTint": "#F5B041",
-    "startAtb": 0.45,
+    "startAtb": 0.5,
     "spellIds": [
       "line_drill",
       "volt_snap",

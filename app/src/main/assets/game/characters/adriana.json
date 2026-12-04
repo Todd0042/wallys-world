@@ -24,7 +24,7 @@
     "speed": 52,
     "defense": 6,
     "avatarTint": "#F06292",
-    "startAtb": 0.35,
+    "startAtb": 0.5,
     "spellIds": [
       "truth_smite",
       "the_backrub",
