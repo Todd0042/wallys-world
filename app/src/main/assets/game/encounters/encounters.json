@@ -17,16 +17,16 @@
           "name": "The Freight Wall",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 586,
-          "attack": 18
+          "hp": 505,
+          "attack": 22
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_a",
           "name": "The Fluorescent Hum",
           "atbGauge": 0.2,
-          "hp": 221,
-          "attack": 20
+          "hp": 191,
+          "attack": 25
         }
       ],
       "environmentId": "trench"
@@ -85,7 +85,7 @@
           "name": "Mattie-T",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 1040,
+          "hp": 969,
           "attack": 7
         },
         {
@@ -93,7 +93,7 @@
           "id": "email_a",
           "name": "The Poisoned Email",
           "atbGauge": 0.25,
-          "hp": 213,
+          "hp": 198,
           "attack": 6
         }
       ],
@@ -133,24 +133,24 @@
           "name": "The Friday Rush",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 372,
-          "attack": 11
+          "hp": 321,
+          "attack": 12
         },
         {
           "templateId": "bay_grime",
           "id": "grime_a",
           "name": "The Bay Grime",
           "atbGauge": 0.25,
-          "hp": 476,
-          "attack": 7
+          "hp": 411,
+          "attack": 8
         },
         {
           "templateId": "tire_tower",
           "id": "tower_a",
           "name": "The Tire Tower",
           "atbGauge": 0.2,
-          "hp": 434,
-          "attack": 8
+          "hp": 374,
+          "attack": 9
         }
       ],
       "environmentId": "service_bay"
@@ -172,7 +172,7 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 255,
-          "attack": 12
+          "attack": 14
         },
         {
           "templateId": "jury_watch",
@@ -180,14 +180,14 @@
           "name": "The Watchful Eye",
           "atbGauge": 0.35,
           "hp": 238,
-          "attack": 13
+          "attack": 15
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_c",
           "name": "The Fluorescent Hum",
           "hp": 137,
-          "attack": 10,
+          "attack": 12,
           "atbGauge": 0.2
         }
       ],
@@ -209,16 +209,16 @@
           "name": "The Man They Wanted",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 799,
-          "attack": 19
+          "hp": 959,
+          "attack": 27
         },
         {
           "templateId": "grievance_file",
           "id": "file_a",
           "name": "The Grievance File",
           "atbGauge": 0.3,
-          "hp": 652,
-          "attack": 18
+          "hp": 782,
+          "attack": 26
         }
       ],
       "bossPhases": [
@@ -256,16 +256,16 @@
           "name": "Jury",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "attack": 20,
-          "hp": 1264
+          "attack": 16,
+          "hp": 1357
         },
         {
           "templateId": "grievance_file",
           "id": "file_b",
           "name": "The Grievance File",
           "atbGauge": 0.25,
-          "attack": 15,
-          "hp": 277
+          "attack": 12,
+          "hp": 297
         }
       ],
       "bossPhases": [
@@ -380,7 +380,7 @@
           "name": "The Area Director",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 551,
+          "hp": 1019,
           "attack": 15
         },
         {
@@ -388,7 +388,7 @@
           "id": "edict_a",
           "name": "The Executive Edict",
           "atbGauge": 0.3,
-          "hp": 107,
+          "hp": 198,
           "attack": 14
         }
       ],
@@ -428,16 +428,16 @@
           "name": "Azalia",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 1188,
-          "attack": 13
+          "hp": 1235,
+          "attack": 16
         },
         {
           "templateId": "unstamped_smile",
           "id": "smile_a",
           "name": "The Unstamped Smile",
           "atbGauge": 0.3,
-          "hp": 222,
-          "attack": 10
+          "hp": 231,
+          "attack": 12
         }
       ],
       "bossPhases": [
@@ -476,7 +476,7 @@
           "name": "District Safety Investigator",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 878,
+          "hp": 1164,
           "attack": 11
         },
         {
@@ -484,7 +484,7 @@
           "id": "report_a",
           "name": "The Buried Report",
           "atbGauge": 0.3,
-          "hp": 183,
+          "hp": 243,
           "attack": 10
         }
       ],
@@ -524,7 +524,7 @@
           "name": "The Regional Desk",
           "isTargeted": true,
           "atbGauge": 0.42,
-          "hp": 451,
+          "hp": 942,
           "attack": 9
         },
         {
@@ -532,14 +532,14 @@
           "id": "cc_a",
           "name": "The CC Line",
           "atbGauge": 0.3,
-          "hp": 98,
+          "hp": 205,
           "attack": 8
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_f",
           "name": "The Fluorescent Hum",
-          "hp": 43,
+          "hp": 90,
           "attack": 6,
           "atbGauge": 0.2
         }
@@ -578,8 +578,8 @@
           "templateId": "shingles_fire",
           "id": "fire2_boss",
           "name": "The Second Outbreak",
-          "hp": 796,
-          "attack": 16,
+          "hp": 1143,
+          "attack": 17,
           "isTargeted": true,
           "atbGauge": 0.4
         },
@@ -587,8 +587,8 @@
           "templateId": "fluorescent_hum",
           "id": "hum_g",
           "name": "The Fluorescent Hum",
-          "hp": 122,
-          "attack": 11,
+          "hp": 175,
+          "attack": 12,
           "atbGauge": 0.2
         }
       ],
@@ -620,7 +620,7 @@
           "name": "The Sixth in Line",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 306,
+          "hp": 272,
           "attack": 13
         },
         {
@@ -628,7 +628,7 @@
           "id": "wall_a",
           "name": "The Queue Wall",
           "atbGauge": 0.3,
-          "hp": 429,
+          "hp": 381,
           "attack": 12
         },
         {
@@ -636,7 +636,7 @@
           "id": "blitz_a",
           "name": "The Register Blitz",
           "atbGauge": 0.25,
-          "hp": 276,
+          "hp": 245,
           "attack": 14
         }
       ],
@@ -658,15 +658,15 @@
           "name": "The One-Man Close",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 637,
-          "attack": 13
+          "hp": 889,
+          "attack": 8
         },
         {
           "templateId": "queue_wall",
           "id": "wall_b",
           "name": "The Queue Wall",
-          "hp": 185,
-          "attack": 9,
+          "hp": 258,
+          "attack": 5,
           "atbGauge": 0.25
         }
       ],
@@ -706,23 +706,23 @@
           "name": "The Blotter Regulars",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 405,
-          "attack": 11
+          "hp": 330,
+          "attack": 13
         },
         {
           "templateId": "grab_and_run",
           "id": "grab_a",
           "name": "The Grab-and-Run",
           "atbGauge": 0.3,
-          "hp": 349,
-          "attack": 12
+          "hp": 285,
+          "attack": 14
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_h",
           "name": "The Fluorescent Hum",
-          "hp": 128,
-          "attack": 8,
+          "hp": 104,
+          "attack": 9,
           "atbGauge": 0.2
         }
       ],
@@ -778,23 +778,23 @@
           "name": "The Parking Lot Draw",
           "isTargeted": true,
           "atbGauge": 0.42,
-          "hp": 700,
-          "attack": 12
+          "hp": 976,
+          "attack": 9
         },
         {
           "templateId": "grab_and_run",
           "id": "grab_b",
           "name": "The Crowd",
-          "hp": 136,
-          "attack": 9,
+          "hp": 190,
+          "attack": 7,
           "atbGauge": 0.3
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_i",
           "name": "The Sodium Light",
-          "hp": 56,
-          "attack": 8,
+          "hp": 78,
+          "attack": 6,
           "atbGauge": 0.2
         }
       ],
@@ -891,7 +891,7 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 1426,
-          "attack": 12
+          "attack": 11
         },
         {
           "templateId": "zero_report",
@@ -1002,23 +1002,23 @@
           "name": "Amandy",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 695,
-          "attack": 11
+          "hp": 1087,
+          "attack": 7
         },
         {
           "templateId": "claim_blizzard",
           "id": "claim_c",
           "name": "The Impossible Number",
           "atbGauge": 0.3,
-          "hp": 160,
-          "attack": 8
+          "hp": 250,
+          "attack": 5
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_l",
           "name": "The Fluorescent Hum",
-          "hp": 65,
-          "attack": 7,
+          "hp": 102,
+          "attack": 5,
           "atbGauge": 0.2
         }
       ],
@@ -1104,7 +1104,7 @@
           "templateId": "shingles_fire",
           "id": "fire3_boss",
           "name": "The Third Outbreak",
-          "hp": 798,
+          "hp": 1345,
           "attack": 16,
           "isTargeted": true,
           "atbGauge": 0.4
@@ -1113,7 +1113,7 @@
           "templateId": "fluorescent_hum",
           "id": "hum_n",
           "name": "The Fluorescent Hum",
-          "hp": 113,
+          "hp": 191,
           "attack": 10,
           "atbGauge": 0.2
         }
@@ -1146,23 +1146,23 @@
           "name": "The Relocation Contract",
           "isTargeted": true,
           "atbGauge": 0.44,
-          "hp": 735,
-          "attack": 14
+          "hp": 863,
+          "attack": 15
         },
         {
           "templateId": "cc_protocol",
           "id": "cc_b",
           "name": "The Clawback",
           "atbGauge": 0.3,
-          "hp": 134,
-          "attack": 12
+          "hp": 157,
+          "attack": 13
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_o",
           "name": "The Fluorescent Hum",
-          "hp": 59,
-          "attack": 10,
+          "hp": 69,
+          "attack": 11,
           "atbGauge": 0.2
         }
       ],
@@ -1202,24 +1202,24 @@
           "name": "The Asphalt Gauntlet",
           "isTargeted": true,
           "atbGauge": 0.44,
-          "hp": 803,
-          "attack": 15
+          "hp": 1153,
+          "attack": 14
         },
         {
           "templateId": "friday_rush",
           "id": "traffic_wall",
           "name": "The Brake-Light Wall",
           "atbGauge": 0.3,
-          "hp": 163,
-          "attack": 14
+          "hp": 234,
+          "attack": 13
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_road",
           "name": "The Highway Hum",
           "atbGauge": 0.2,
-          "hp": 82,
-          "attack": 11
+          "hp": 118,
+          "attack": 10
         }
       ],
       "bossPhases": [
@@ -1296,24 +1296,24 @@
           "name": "Sriniviii",
           "isTargeted": true,
           "atbGauge": 0.44,
-          "hp": 559,
-          "attack": 13
+          "hp": 606,
+          "attack": 11
         },
         {
           "templateId": "goalpost_cart",
           "id": "goalpost_a",
           "name": "The Moving Goalposts",
           "atbGauge": 0.3,
-          "hp": 547,
-          "attack": 12
+          "hp": 593,
+          "attack": 10
         },
         {
           "templateId": "hostile_floor",
           "id": "cold_floor",
           "name": "The Cold Floor",
           "atbGauge": 0.25,
-          "hp": 128,
-          "attack": 10
+          "hp": 139,
+          "attack": 8
         }
       ],
       "bossPhases": [
@@ -1352,24 +1352,24 @@
           "name": "Ohmar, the Store Lead",
           "isTargeted": true,
           "atbGauge": 0.46,
-          "hp": 624,
-          "attack": 18
+          "hp": 943,
+          "attack": 19
         },
         {
           "templateId": "cc_protocol",
           "id": "formal_paper",
           "name": "The Formal Paper",
           "atbGauge": 0.3,
-          "hp": 120,
-          "attack": 13
+          "hp": 181,
+          "attack": 14
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_office",
           "name": "The Fluorescent Hum",
           "atbGauge": 0.2,
-          "hp": 61,
-          "attack": 11
+          "hp": 92,
+          "attack": 12
         }
       ],
       "bossPhases": [
@@ -1409,7 +1409,7 @@
           "isTargeted": true,
           "atbGauge": 0.44,
           "hp": 876,
-          "attack": 16
+          "attack": 15
         },
         {
           "templateId": "buried_report",
@@ -1417,7 +1417,7 @@
           "name": "The Pointless Task",
           "atbGauge": 0.3,
           "hp": 167,
-          "attack": 13
+          "attack": 12
         },
         {
           "templateId": "fluorescent_hum",
@@ -1464,7 +1464,7 @@
           "name": "The Fourth Signal",
           "isTargeted": true,
           "atbGauge": 0.48,
-          "hp": 691,
+          "hp": 1245,
           "attack": 17
         },
         {
@@ -1472,7 +1472,7 @@
           "id": "hum_fire",
           "name": "The Hum Behind the Pain",
           "atbGauge": 0.2,
-          "hp": 71,
+          "hp": 128,
           "attack": 11
         }
       ],
@@ -1510,24 +1510,24 @@
           "name": "The Redemption Schedule",
           "isTargeted": true,
           "atbGauge": 0.46,
-          "hp": 914,
-          "attack": 9
+          "hp": 852,
+          "attack": 8
         },
         {
           "templateId": "cc_protocol",
           "id": "clawback_florida",
           "name": "The Clawback",
           "atbGauge": 0.3,
-          "hp": 167,
-          "attack": 7
+          "hp": 156,
+          "attack": 6
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_redemption",
           "name": "The Threat of Clawback",
           "atbGauge": 0.2,
-          "hp": 85,
-          "attack": 6
+          "hp": 79,
+          "attack": 5
         }
       ],
       "bossPhases": [
@@ -1566,24 +1566,24 @@
           "name": "The Alternative",
           "isTargeted": true,
           "atbGauge": 0.5,
-          "hp": 1242,
-          "attack": 26
+          "hp": 1346,
+          "attack": 23
         },
         {
           "templateId": "metrics_dashboard",
           "id": "the_arithmetic",
           "name": "The Arithmetic of the Machine",
           "atbGauge": 0.3,
-          "hp": 185,
-          "attack": 22
+          "hp": 200,
+          "attack": 19
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_3am",
           "name": "The Hum of the Silent Store",
           "atbGauge": 0.2,
-          "hp": 113,
-          "attack": 16
+          "hp": 122,
+          "attack": 14
         }
       ],
       "bossPhases": [
@@ -1622,24 +1622,24 @@
           "name": "The Parting Shot",
           "isTargeted": true,
           "atbGauge": 0.46,
-          "hp": 507,
-          "attack": 14
+          "hp": 938,
+          "attack": 13
         },
         {
           "templateId": "cc_protocol",
           "id": "whisper_line",
           "name": "The Whisper Chain",
           "atbGauge": 0.3,
-          "hp": 100,
-          "attack": 12
+          "hp": 185,
+          "attack": 11
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_parting",
           "name": "The Hum That Doesn't Care",
           "atbGauge": 0.2,
-          "hp": 49,
-          "attack": 10
+          "hp": 91,
+          "attack": 9
         }
       ],
       "bossPhases": [
@@ -1679,7 +1679,7 @@
           "isTargeted": true,
           "atbGauge": 0.38,
           "hp": 1191,
-          "attack": 18
+          "attack": 14
         },
         {
           "templateId": "metrics_dashboard",
@@ -1687,7 +1687,7 @@
           "name": "The Adjusted Dashboard",
           "atbGauge": 0.28,
           "hp": 218,
-          "attack": 18
+          "attack": 14
         },
         {
           "templateId": "fluorescent_hum",
@@ -1695,7 +1695,7 @@
           "name": "The Fluorescent Hum",
           "atbGauge": 0.18,
           "hp": 131,
-          "attack": 13
+          "attack": 10
         }
       ],
       "bossPhases": [
@@ -1731,24 +1731,24 @@
           "name": "Abdoolie",
           "isTargeted": true,
           "atbGauge": 0.44,
-          "hp": 763,
-          "attack": 17
+          "hp": 1302,
+          "attack": 15
         },
         {
           "templateId": "cc_protocol",
           "id": "old_memo_echo",
           "name": "The Old Memo Echo",
           "atbGauge": 0.3,
-          "hp": 144,
-          "attack": 13
+          "hp": 246,
+          "attack": 12
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_act6_ptsd",
           "name": "The Fluorescent Hum",
           "atbGauge": 0.2,
-          "hp": 73,
-          "attack": 11
+          "hp": 125,
+          "attack": 10
         }
       ],
       "bossPhases": [
@@ -1787,16 +1787,16 @@
           "name": "The Service Desk Queue",
           "isTargeted": true,
           "atbGauge": 0.45,
-          "hp": 1205,
-          "attack": 13
+          "hp": 1586,
+          "attack": 12
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_frontend",
           "name": "The Fluorescent Hum",
           "atbGauge": 0.25,
-          "hp": 181,
-          "attack": 10
+          "hp": 238,
+          "attack": 9
         }
       ],
       "bossPhases": [
@@ -1827,24 +1827,24 @@
           "name": "Aussie",
           "isTargeted": true,
           "atbGauge": 0.46,
-          "hp": 523,
-          "attack": 9
+          "hp": 730,
+          "attack": 11
         },
         {
           "templateId": "customer_grind",
           "id": "customer_act6",
           "name": "Overhearing Shopper",
           "atbGauge": 0.32,
-          "hp": 448,
-          "attack": 8
+          "hp": 625,
+          "attack": 10
         },
         {
           "templateId": "fluorescent_hum",
           "id": "hum_act6_threat",
           "name": "The Fluorescent Hum",
           "atbGauge": 0.2,
-          "hp": 68,
-          "attack": 7
+          "hp": 95,
+          "attack": 9
         }
       ],
       "bossPhases": [
@@ -1883,7 +1883,7 @@
           "isTargeted": true,
           "atbGauge": 0.3,
           "hp": 2099,
-          "attack": 20
+          "attack": 24
         },
         {
           "templateId": "metrics_dashboard",
@@ -1891,7 +1891,7 @@
           "name": "The Machine's Last Metric",
           "atbGauge": 0.25,
           "hp": 289,
-          "attack": 26
+          "attack": 31
         }
       ],
       "bossPhases": [
